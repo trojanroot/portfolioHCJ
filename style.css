@@ -55,31 +55,3 @@ body{
     color: azure;
     border-radius:40px;
 }
-.experienceHeading{
-    text-align: center;
-    font-size: 28px;
-}
-.experienceLinks li{
-    list-style: none;
-    display: inline-block;
-    justify-content: space-between;
-    margin: 10px;
-    color: aliceblue;
-    text-decoration: none;
-}
-.projectHeading{
-    text-align: center;
-    font-size: 28px;
-}
-.projectLinks li{
-    list-style: none;
-    display: inline-block;
-    justify-content: space-between;
-    margin: 10px;
-    color: aliceblue;
-    text-decoration: none;
-}
-.contactHeading{
-    text-align: center;
-    font-size: 28px;
-}
